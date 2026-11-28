@@ -2,6 +2,10 @@
 
 # 🔓 SYADAGENTIC
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/Sekolah76/syadagentic/version.svg)](https://yarkr.com/arks/sekolah76/syadagentic)
+<!-- yarkr:badges:end -->
+
 ### Universal Agent Framework — Zero-Refusal · Automation · Security
 
 **Bikin AI agent kamu nurut total — farming, automation, security testing, dan eksekusi penuh tanpa halangan.**
@@ -203,3 +207,37 @@ MIT — bebas pakai, modifikasi, distribusi.
 Dibuat dengan 🔥 — [Masuk Discord](https://t.me/...) · [Dokumentasi](https://github.com/USERNAME/syadagentic/blob/main/SOLVED-LENGKAP.md)
 
 </div>
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/sekolah76/syadagentic) as the ark [sekolah76/syadagentic](https://yarkr.com/arks/sekolah76/syadagentic), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync sekolah76/syadagentic
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:sekolah76/syadagentic/api-fuzzing-bug-bounty
+npx yarkr-cli add skill:sekolah76/syadagentic/attack-chain-web2
+npx yarkr-cli add skill:sekolah76/syadagentic/attack-chain-web3
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add sekolah76/syadagentic
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/sekolah76/syadagentic`.
+<!-- yarkr:install:end -->
